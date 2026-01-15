@@ -1,0 +1,64 @@
+.post-main {
+  display: flex;
+  flex-direction: column;
+  border: 1px;
+  border-color: black;
+  border-style: groove;
+  justify-content: center;
+  margin: 2rem;
+  padding: 1rem;
+
+}
+
+.post-title {
+  font-weight: bold;
+  font-size: large;
+  align-self: center;
+}
+
+.post-body {
+
+}
+
+.user-section {
+ 
+  display: flex;
+  gap: 2rem;
+  justify-content: start;
+  
+  
+}
+
+.user-info {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+  max-height: 2rem;
+  border: none;
+  background-color: white;
+  cursor: pointer;
+  
+}
+
+.user-name {
+  font-size: 15px;
+  font-weight: bold;
+}
+
+.user-image {
+ height: 1.5rem;
+}
+
+.comment-section {
+
+}
+
+.user-comment {
+  font-family: Arial, Helvetica, sans-serif;
+  
+}
+
+.showMore {
+  
+}
